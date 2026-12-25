@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 336" width="1000" height="336" role="img" aria-label="Atividade no GitHub nos últimos 12 meses: 739 contribuições, 55 dias ativos, pico de 92 em um dia. Linguagens: TypeScript 62%, Java 13%, JavaScript 9%, HTML 8%, Outras 8%.">
-<title>Atividade no GitHub nos últimos 12 meses: 739 contribuições, 55 dias ativos, pico de 92 em um dia. Linguagens: TypeScript 62%, Java 13%, JavaScript 9%, HTML 8%, Outras 8%.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 336" width="1000" height="336" role="img" aria-label="Atividade no GitHub nos últimos 12 meses: 766 contribuições, 57 dias ativos, pico de 92 em um dia. Linguagens: TypeScript 55%, Java 12%, C# 8%, JavaScript 8%, Outras 17%.">
+<title>Atividade no GitHub nos últimos 12 meses: 766 contribuições, 57 dias ativos, pico de 92 em um dia. Linguagens: TypeScript 55%, Java 12%, C# 8%, JavaScript 8%, Outras 17%.</title>
 
 <defs>
 <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#F4F4F5" stroke-opacity="0.04"/></pattern>
@@ -9,10 +9,10 @@
 <rect x="0.5" y="0.5" width="999" height="335" rx="16" fill="url(#grid)"/>
 <text x="32" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#06B6D4" letter-spacing="2.5">REGISTRO DE ATIVIDADE</text>
 <text x="968" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8B95A5" text-anchor="end" letter-spacing="2.5">ÚLTIMOS 12 MESES · DADOS PÚBLICOS</text>
-<text x="30" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="76" font-weight="800" fill="#F4F4F5" letter-spacing="-2">739</text>
+<text x="30" y="128" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="76" font-weight="800" fill="#F4F4F5" letter-spacing="-2">766</text>
 <text x="32" y="156" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" fill="#8B95A5">contribuições</text>
 <text x="32" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8B95A5" letter-spacing="1.8">DIAS ATIVOS</text>
-<text x="250" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#F4F4F5" text-anchor="end" letter-spacing="0.5">55</text>
+<text x="250" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#F4F4F5" text-anchor="end" letter-spacing="0.5">57</text>
 <path d="M121 187H225" stroke="#3B4252" stroke-dasharray="1 4"/>
 <text x="32" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8B95A5" letter-spacing="1.8">PICO EM UM DIA</text>
 <text x="250" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#F4F4F5" text-anchor="end" letter-spacing="0.5">92</text>
@@ -97,25 +97,25 @@
 <path d="M930.1 210v8" stroke="#3B4252"/>
 <rect x="932.6" y="208.5" width="7.8" height="1.5" fill="#3B4252"/>
 <rect x="945.2" y="208.5" width="7.8" height="1.5" fill="#3B4252"/>
-<rect x="957.8" y="207.0" width="7.8" height="3.0" rx="1.5" fill="#06B6D4"/>
+<rect x="957.8" y="193.9" width="7.8" height="16.1" rx="1.5" fill="#06B6D4"/>
 <path d="M300 210H968" stroke="#3B4252"/>
 <text x="32" y="262" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8B95A5" letter-spacing="1.8">LINGUAGENS</text>
 <clipPath id="lc"><rect x="140" y="254" width="828" height="9" rx="4.5"/></clipPath><g clip-path="url(#lc)">
-<rect x="140.0" y="254" width="510.4" height="9" fill="#06B6D4"/>
-<rect x="652.4" y="254" width="105.7" height="9" fill="#84CC16"/>
-<rect x="760.2" y="254" width="70.0" height="9" fill="#F4F4F5"/>
-<rect x="832.2" y="254" width="67.2" height="9" fill="#8B95A5"/>
-<rect x="901.4" y="254" width="64.6" height="9" fill="#3B4252"/>
+<rect x="140.0" y="254" width="456.4" height="9" fill="#06B6D4"/>
+<rect x="598.4" y="254" width="94.4" height="9" fill="#84CC16"/>
+<rect x="694.8" y="254" width="65.3" height="9" fill="#F4F4F5"/>
+<rect x="762.1" y="254" width="62.4" height="9" fill="#8B95A5"/>
+<rect x="826.5" y="254" width="139.5" height="9" fill="#3B4252"/>
 </g>
 <circle cx="144" cy="286" r="4" fill="#06B6D4"/>
-<text x="154" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">TypeScript 62%</text>
+<text x="154" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">TypeScript 55%</text>
 <circle cx="278.908" cy="286" r="4" fill="#84CC16"/>
-<text x="288.908" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">Java 13%</text>
+<text x="288.908" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">Java 12%</text>
 <circle cx="372.284" cy="286" r="4" fill="#F4F4F5"/>
-<text x="382.284" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">JavaScript 9%</text>
-<circle cx="500.27" cy="286" r="4" fill="#8B95A5"/>
-<text x="510.27" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">HTML 8%</text>
-<circle cx="586.7239999999999" cy="286" r="4" fill="#3B4252"/>
-<text x="596.7239999999999" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">Outras 8%</text>
-<text x="968" y="316" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#3B4252" text-anchor="end" letter-spacing="1.5">GERADO POR GITHUB ACTIONS · 2026-12-24</text>
+<text x="382.284" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">C# 8%</text>
+<circle cx="444.894" cy="286" r="4" fill="#8B95A5"/>
+<text x="454.894" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">JavaScript 8%</text>
+<circle cx="572.88" cy="286" r="4" fill="#3B4252"/>
+<text x="582.88" y="290" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#F4F4F5" letter-spacing="0.3">Outras 17%</text>
+<text x="968" y="316" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8" fill="#3B4252" text-anchor="end" letter-spacing="1.5">GERADO POR GITHUB ACTIONS · 2026-12-25</text>
 </svg>
